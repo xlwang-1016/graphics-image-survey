@@ -1,0 +1,5 @@
+This project does not include an open-source license yet.
+
+Before adding MIT or another license, confirm that you have the right to publish and
+license the questionnaire wording and any third-party materials. A code license does
+not grant permission to reuse respondent data or research instruments automatically.
